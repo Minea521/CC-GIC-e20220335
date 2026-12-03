@@ -27,4 +27,4 @@
 ![SELECT * FROM students on restored-db](images/08-mysql-recovered-rows.png)
 
 ## Clean-Up Confirmation
-- [ ] `midterm-db`, `restored-db`, `midterm-db-snap`, `midterm-db-subnets`, `rds-client`, `db-sg`, `client-sg`, `rds-igw`, and `rds-vpc` deleted.
+- [done] `midterm-db`, `restored-db`, `midterm-db-snap`, `midterm-db-subnets`, `rds-client`, `db-sg`, `client-sg`, `rds-igw`, and `rds-vpc` deleted.
