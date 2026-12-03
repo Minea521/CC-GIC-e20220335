@@ -7,6 +7,7 @@
 
 ## 1. Custom VPC, Subnets & DB Subnet Group
 ![rds-vpc subnets and DB subnet group](images/01-vpc-subnets-group.png)
+![rds-vpc subnets and DB subnet group](images/01-vpc-subnets-group-part2.png)
 
 ## 2. Security Group Chaining (`db-sg`)
 ![db-sg allowing 3306 from client-sg only](images/02-db-sg-chaining.png)
